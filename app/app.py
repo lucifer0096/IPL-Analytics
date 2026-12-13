@@ -1,7 +1,7 @@
 """IPL Analytics -- every IPL season from the inaugural 2008 campaign
 through the latest, built on Cricsheet's official ball-by-ball files.
 
-Seven in-page tabs, one honest rule: every number is a plain sum over the
+Ten in-page tabs, one honest rule: every number is a plain sum over the
 official record (points tables, NRR with the all-out quota, Orange/Purple
 Cap totals, head-to-head, player careers) or a clearly-labelled TOY model
 (the season replay). Nothing is inferred beyond what the data carries,

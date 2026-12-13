@@ -9,7 +9,7 @@ Every IPL season (2008 → latest) from Cricsheet's official ball-by-ball record
 
 ## Commands
 ```bash
-pip install -r requirements.txt
+pip install -r requirements.txt -r requirements-dev.txt
 streamlit run app/app.py
 python src/collector/cricsheet.py       # refresh from Cricsheet (network) or --zip/--no-download for local cache
 pytest -q                               # all offline: synthetic fixtures + committed-data render checks
@@ -20,7 +20,7 @@ ruff check app src
 - One rule: every number is a plain sum over the official record or a clearly-labelled toy model. Never invent data or infer beyond the record; when the record is silent, the UI says so.
 - The collector stays stdlib-only — only the app may use third-party packages.
 - Franchise renames and same-ground spelling merges are intentional logic — check tests before "simplifying" them.
-- `requirements.txt` pins mirror FPL/NBA-Analytics — edit `requirements.in`, re-resolve, mirror in siblings.
+- `requirements.txt` / `requirements-dev.txt` pins mirror FPL/NBA-Analytics — update both files together and mirror in siblings (there is no `requirements.in` in this repo).
 - Verify with `pytest -q` + `ruff check app src` (or `/check`).
 
 ## OpenCode setup in this repo

@@ -16,3 +16,12 @@ venv/
 # never committed.
 coverage.xml
 .coverage
+
+# Local secrets / OS noise -- never committed. (.streamlit/config.toml IS
+# committed on purpose; only secrets.toml is ignored.)
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+.DS_Store
+htmlcov/

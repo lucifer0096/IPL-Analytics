@@ -47,5 +47,5 @@ Non-negotiables:
 - One rule governs the whole repo: every number is either a plain sum over the official Cricsheet record or a clearly-labelled toy model. Never invent data, never infer beyond what the record carries, and when the record is silent the UI must say so.
 - The collector (`python src/collector/cricsheet.py [--zip PATH] [--no-download]`) is stdlib-only on purpose — keep it that way. Only the app needs third-party packages.
 - Franchise renames and same-ground spelling variants are merged deliberately in the app logic; do not "fix" apparent duplicates without checking the merge rules and tests.
-- `requirements.txt` is generated pins mirrored with FPL/NBA-Analytics — never hand-edit (denied); change `requirements.in` and mirror in sibling repos.
+- `requirements.txt` pins are mirrored with FPL/NBA-Analytics — never hand-edit casually (denied); pin changes update `requirements.txt` + `requirements-dev.txt` together and mirror in sibling repos (there is no `requirements.in` here).
 - All tests are offline (`pytest -q`, synthetic fixtures + committed-data render checks). Also run `ruff check app src`.

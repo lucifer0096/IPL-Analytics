@@ -5,10 +5,17 @@
 
 **Live app: <https://ipl-analytics.streamlit.app/>**
 
-Every IPL season from the inaugural 2008 campaign through the latest,
+Built by **Rahul Bhaskaran** (Auckland, NZ) — a data / business analyst
+portfolio project: a stdlib-only Python collector that turns
+ball-by-ball JSON into auditable aggregates, a Streamlit + Plotly
+dashboard over the committed build, offline tests (synthetic fixtures +
+AppTest renders), pinned dependencies, and CI with lint + coverage.
+
+Every IPL season from the inaugural 2008 campaign through 2026,
 built on [Cricsheet](https://cricsheet.org)'s official ball-by-ball
-record (1,243 matches, 19 seasons, 804 players -- and refreshed by
-rerunning one script).
+record (1,243 matches, 19 seasons, 813 players; committed data
+generated 2026-10-16 — refreshed by rerunning one script, see
+[Refreshing the data](#refreshing-the-data)).
 
 Ten tabs, one rule: **every number is either a plain sum over the
 official record or a clearly-labelled toy model.** Nothing is invented,

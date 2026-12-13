@@ -297,5 +297,5 @@ and no-results count in a venue's match count but award nobody a win.
   Caps are computable aggregates, shown as such.
 - Not live: Cricsheet republishes post-match; the app reads the
   committed build and stamps its generation time in the sidebar.
-- 804 players keyed by Cricsheet registry ids; display names are the
+- 813 players keyed by Cricsheet registry ids; display names are the
   spellings Cricsheet records.

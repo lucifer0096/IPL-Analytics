@@ -3,6 +3,9 @@
 # Deliberately separate from requirements.txt so the Streamlit Cloud deploy
 # -- which installs that file verbatim -- doesn't carry linters it never runs.
 ruff==0.17.6
+# Test runner for the offline suite (`pytest -q`); CI and local dev
+# install this file on top of requirements.txt.
+pytest==9.2.0
 # Coverage report for CI (`pytest --cov`): the workflow uploads coverage.xml
 # as an artifact and prints the total in the step summary.
 pytest-cov==7.1.0
