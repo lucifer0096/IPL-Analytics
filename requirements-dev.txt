@@ -2,7 +2,7 @@
 # `pip install -r requirements-dev.txt` (on top of requirements.txt).
 # Deliberately separate from requirements.txt so the Streamlit Cloud deploy
 # -- which installs that file verbatim -- doesn't carry linters it never runs.
-ruff==0.17.6
+ruff==0.17.7
 # Test runner for the offline suite (`pytest -q`); CI and local dev
 # install this file on top of requirements.txt.
 pytest==9.2.0
