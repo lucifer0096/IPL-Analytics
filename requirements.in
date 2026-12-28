@@ -1,4 +1,9 @@
-pandas
-plotly
-pytest
-streamlit
+# Top-level dependency ranges for the app subset -- the source of truth for
+# what this project WANTS. Bump versions here first, then re-resolve the
+# exact pins in requirements.txt (app deps) and requirements-dev.txt
+# (test/lint tooling, deliberately kept out of the Streamlit Cloud deploy).
+# Floors mirror FPL/NBA-Analytics for the shared packages.
+pandas>=3.1.1
+plotly>=7.0
+streamlit>=1.67.0
+pytest>=9.2.0

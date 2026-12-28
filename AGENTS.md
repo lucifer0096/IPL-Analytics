@@ -20,7 +20,7 @@ ruff check app src
 - One rule: every number is a plain sum over the official record or a clearly-labelled toy model. Never invent data or infer beyond the record; when the record is silent, the UI says so.
 - The collector stays stdlib-only — only the app may use third-party packages.
 - Franchise renames and same-ground spelling merges are intentional logic — check tests before "simplifying" them.
-- `requirements.txt` / `requirements-dev.txt` pins mirror FPL/NBA-Analytics — update both files together and mirror in siblings (there is no `requirements.in` in this repo).
+- `requirements.txt` / `requirements-dev.txt` pins mirror FPL/NBA-Analytics — edit `requirements.in` floors first, re-resolve both pin files, and mirror shared-package changes in siblings.
 - Verify with `pytest -q` + `ruff check app src` (or `/check`).
 
 ## OpenCode setup in this repo
