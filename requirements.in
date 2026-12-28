@@ -3,7 +3,7 @@
 # exact pins in requirements.txt (app deps) and requirements-dev.txt
 # (test/lint tooling, deliberately kept out of the Streamlit Cloud deploy).
 # Floors mirror FPL/NBA-Analytics for the shared packages.
-pandas>=3.1.1
-plotly>=7.0
-streamlit>=1.67.0
+pandas>=3.1.2
+plotly>=7.3.0
+streamlit>=1.69.0
 pytest>=9.2.0
